@@ -1,0 +1,7 @@
+{
+  "name": "Cartão de identificação",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
